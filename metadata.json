@@ -1,0 +1,8 @@
+{
+  "name": "WebTools Pro",
+  "description": "A comprehensive Web 2.0 utility suite featuring PDF conversion, AI analysis, and media tools.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
